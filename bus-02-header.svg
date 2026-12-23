@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 40" width="880" height="40">
+  <rect x="2" y="2" width="876" height="36" rx="6" fill="#0c1f16" stroke="#c9a244" stroke-width="1.2"/>
+  <circle cx="18" cy="20" r="4.5" fill="#081610" stroke="#e5be5c" stroke-width="1.8"/>
+  <circle cx="862" cy="20" r="4.5" fill="#081610" stroke="#e5be5c" stroke-width="1.8"/>
+  <text x="34" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#eef5f0" font-weight="700" letter-spacing="1.2">BUS 02 // CONTRIBUTION ACTIVITY</text>
+  <text x="846" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e5be5c" letter-spacing="1">@riddhisharma-hub</text>
+</svg>

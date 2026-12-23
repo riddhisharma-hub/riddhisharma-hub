@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="880" height="320">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#122b1f" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="2" width="876" height="316" rx="10" fill="#0c1f16" stroke="#c9a244" stroke-width="1.5"/>
+  <rect x="3" y="3" width="874" height="314" rx="9" fill="url(#grid)" opacity="0.5"/>
+  <circle cx="14" cy="14" r="5" fill="#081610" stroke="#e5be5c" stroke-width="2"/>
+  <circle cx="14" cy="14" r="1.8" fill="#e5be5c"/>
+  <circle cx="866" cy="14" r="5" fill="#081610" stroke="#e5be5c" stroke-width="2"/>
+  <circle cx="866" cy="14" r="1.8" fill="#e5be5c"/>
+  <circle cx="14" cy="306" r="5" fill="#081610" stroke="#e5be5c" stroke-width="2"/>
+  <circle cx="14" cy="306" r="1.8" fill="#e5be5c"/>
+  <circle cx="866" cy="306" r="5" fill="#081610" stroke="#e5be5c" stroke-width="2"/>
+  <circle cx="866" cy="306" r="1.8" fill="#e5be5c"/>
+
+  <!-- Top Silkscreen Bar -->
+  <text x="34" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e5be5c" font-weight="700" letter-spacing="1.2">REV 2.6 // PCB-886 · ENIG GOLD · @RIDDHISHARMA-HUB</text>
+  <text x="846" y="31" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#5ea882" letter-spacing="0.8">riddhisharma.vercel.app</text>
+  <line x1="34" y1="42" x2="846" y2="42" stroke="#173828" stroke-width="1.2"/>
+
+  <!-- Decorative PCB Traces -->
+  <path d="M 560 120 L 620 120 L 635 135 L 670 135" fill="none" stroke="#173828" stroke-width="1.5"/>
+  <path d="M 560 155 L 630 155 L 645 145 L 670 145" fill="none" stroke="#173828" stroke-width="1.5"/>
+  <path d="M 560 175 L 610 175 L 625 190 L 670 190" fill="none" stroke="#173828" stroke-width="1.5"/>
+
+  <!-- Left Content -->
+  <text x="34" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#5ea882" letter-spacing="1.4">SILKSCREEN // RIDDHI SHARMA</text>
+  <text x="34" y="114" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="36" fill="#eef5f0" font-weight="800" letter-spacing="0.5">RIDDHISHARMA-HUB</text>
+
+  <text x="34" y="144" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3bdb0">I build things that work well and look good doing it. I like the moment when a</text>
+  <text x="34" y="164" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3bdb0">circuit lights up, and the moment a layout finally clicks.</text>
+
+  <!-- BUS Bar -->
+  <rect x="34" y="186" width="530" height="32" rx="4" fill="#081610" stroke="#173828" stroke-width="1.2"/>
+  <text x="48" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#eef5f0" font-weight="700">BUS: <tspan fill="#e5be5c">JavaScript</tspan> <tspan fill="#5ea882">·</tspan> <tspan fill="#e5be5c">CSS</tspan> <tspan fill="#5ea882">·</tspan> <tspan fill="#e5be5c">HTML</tspan></text>
+
+  <!-- Right IC Chip (QFP Package with pixel face) -->
+  <g transform="translate(685, 76)">
+    <!-- Pins Top -->
+    <g fill="#e5be5c">
+      <rect x="24" y="0" width="5" height="12" rx="1"/><rect x="36" y="0" width="5" height="12" rx="1"/>
+      <rect x="48" y="0" width="5" height="12" rx="1"/><rect x="60" y="0" width="5" height="12" rx="1"/>
+      <rect x="72" y="0" width="5" height="12" rx="1"/><rect x="84" y="0" width="5" height="12" rx="1"/>
+      <!-- Pins Bottom -->
+      <rect x="24" y="102" width="5" height="12" rx="1"/><rect x="36" y="102" width="5" height="12" rx="1"/>
+      <rect x="48" y="102" width="5" height="12" rx="1"/><rect x="60" y="102" width="5" height="12" rx="1"/>
+      <rect x="72" y="102" width="5" height="12" rx="1"/><rect x="84" y="102" width="5" height="12" rx="1"/>
+      <!-- Pins Left -->
+      <rect x="0" y="24" width="12" height="5" rx="1"/><rect x="0" y="36" width="12" height="5" rx="1"/>
+      <rect x="0" y="48" width="12" height="5" rx="1"/><rect x="0" y="60" width="12" height="5" rx="1"/>
+      <rect x="0" y="72" width="12" height="5" rx="1"/><rect x="0" y="84" width="12" height="5" rx="1"/>
+      <!-- Pins Right -->
+      <rect x="102" y="24" width="12" height="5" rx="1"/><rect x="102" y="36" width="12" height="5" rx="1"/>
+      <rect x="102" y="48" width="12" height="5" rx="1"/><rect x="102" y="60" width="12" height="5" rx="1"/>
+      <rect x="102" y="72" width="12" height="5" rx="1"/><rect x="102" y="84" width="12" height="5" rx="1"/>
+    </g>
+    <!-- Chip Body -->
+    <rect x="14" y="14" width="86" height="86" rx="6" fill="#081610" stroke="#e5be5c" stroke-width="2.5"/>
+    <!-- Inner Gold Die -->
+    <rect x="26" y="26" width="62" height="62" rx="4" fill="#e5be5c"/>
+    <!-- Cute Pixel Face -->
+    <rect x="38" y="36" width="8" height="14" fill="#081610"/>
+    <rect x="68" y="36" width="8" height="14" fill="#081610"/>
+    <rect x="46" y="48" width="22" height="6" fill="#081610"/>
+    <rect x="38" y="66" width="8" height="8" fill="#081610"/>
+    <rect x="68" y="66" width="8" height="8" fill="#081610"/>
+    <rect x="46" y="74" width="22" height="6" fill="#081610"/>
+    <text x="57" y="132" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8f7535" letter-spacing="1">U1 · RH-SOC · 3.3V</text>
+  </g>
+
+  <!-- 4 Bottom Stat Pins -->
+  <g transform="translate(34, 236)">
+    <!-- Pin 01 -->
+    <rect x="0" y="0" width="194" height="54" rx="4" fill="#081610" stroke="#173828" stroke-width="1.2"/>
+    <circle cx="14" cy="18" r="3" fill="#e5be5c"/>
+    <text x="24" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#5ea882" letter-spacing="0.8">PIN 01 · REPOS</text>
+    <text x="14" y="43" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" fill="#eef5f0" font-weight="700">4</text>
+
+    <!-- Pin 02 -->
+    <rect x="206" y="0" width="194" height="54" rx="4" fill="#081610" stroke="#173828" stroke-width="1.2"/>
+    <circle cx="220" cy="18" r="3" fill="#e5be5c"/>
+    <text x="230" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#5ea882" letter-spacing="0.8">PIN 02 · STARS</text>
+    <text x="220" y="43" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" fill="#eef5f0" font-weight="700">1</text>
+
+    <!-- Pin 03 -->
+    <rect x="412" y="0" width="194" height="54" rx="4" fill="#081610" stroke="#173828" stroke-width="1.2"/>
+    <circle cx="426" cy="18" r="3" fill="#e5be5c"/>
+    <text x="436" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#5ea882" letter-spacing="0.8">PIN 03 · FOLLOW</text>
+    <text x="426" y="43" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" fill="#eef5f0" font-weight="700">0</text>
+
+    <!-- Pin 04 -->
+    <rect x="618" y="0" width="194" height="54" rx="4" fill="#081610" stroke="#173828" stroke-width="1.2"/>
+    <circle cx="632" cy="18" r="3" fill="#e5be5c"/>
+    <text x="642" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#5ea882" letter-spacing="0.8">PIN 04 · CORE</text>
+    <text x="632" y="43" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" fill="#eef5f0" font-weight="700">JavaScript</text>
+  </g>
+</svg>
